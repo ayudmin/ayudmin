@@ -1,10 +1,3 @@
-<div align='left'>
-    <h5 style=''> 
-        <i>Oh my God I'm shaking with delight right now. Someone is actually looking at my profile! 😊 </i>
-    </h5>
-    <hr>
-    <br>
-</div>
 <div align='left' style="max-width: 50%; margin: auto;">
     <h3 align='' style="padding-left: 25px"><i>👋  Hello</h3> 
     <div align='left' style='display: flex; flex-direction: column; justify-content: center; align-items: center; ';>
